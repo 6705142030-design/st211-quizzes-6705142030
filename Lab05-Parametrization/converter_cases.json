@@ -1,0 +1,21 @@
+{
+  "temperature": [
+    { "id": "c_to_f_freezing", "value": 0, "from_unit": "C", "to_unit": "F", "expected": 32.0 },
+    { "id": "c_to_f_boiling", "value": 100, "from_unit": "C", "to_unit": "F", "expected": 212.0 },
+    { "id": "c_f_equal_point", "value": -40, "from_unit": "C", "to_unit": "F", "expected": -40.0 },
+    { "id": "f_to_c_body_temp", "value": 98.6, "from_unit": "F", "to_unit": "C", "expected": 37.0 },
+    { "id": "c_to_k_abs_zero", "value": -273.15, "from_unit": "C", "to_unit": "K", "expected": 0.0 },
+    { "id": "k_to_c_freezing", "value": 273.15, "from_unit": "K", "to_unit": "C", "expected": 0.0 },
+    { "id": "f_to_k_freezing", "value": 32, "from_unit": "F", "to_unit": "K", "expected": 273.15 },
+    { "id": "lowercase_k_to_f", "value": 300, "from_unit": "k", "to_unit": "f", "expected": 80.33 }
+  ],
+  "distance": [
+    { "id": "km_to_m", "value": 2.5, "from_unit": "km", "to_unit": "m", "expected": 2500.0 },
+    { "id": "m_to_km", "value": 1500, "from_unit": "m", "to_unit": "km", "expected": 1.5 },
+    { "id": "mi_to_km", "value": 1, "from_unit": "mi", "to_unit": "km", "expected": 1.6093 },
+    { "id": "km_to_mi", "value": 5, "from_unit": "km", "to_unit": "mi", "expected": 3.1069 },
+    { "id": "m_to_mi", "value": 1609.34, "from_unit": "m", "to_unit": "mi", "expected": 1.0 },
+    { "id": "zero_km_to_m", "value": 0, "from_unit": "km", "to_unit": "m", "expected": 0.0 },
+    { "id": "same_unit_trimmed", "value": 42.5, "from_unit": " M ", "to_unit": "m", "expected": 42.5 }
+  ]
+}

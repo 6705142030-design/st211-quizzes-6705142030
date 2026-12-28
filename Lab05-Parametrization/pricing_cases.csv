@@ -1,0 +1,9 @@
+id,subtotal,weight_kg,tier,express,expected
+standard_small_std,50,2,standard,false,59.0
+standard_large_free_ship,120,3,standard,false,114.0
+silver_small_express,80,1.5,silver,true,95.5
+silver_boundary_loses_free_ship,100,2,silver,false,99.0
+gold_large_free_ship,200,5,gold,false,170.0
+gold_large_express,200,2,gold,true,191.0
+zero_subtotal_std,0,0,standard,false,5.0
+gold_mixed_case_tier,100,1,Gold,false,92.0
